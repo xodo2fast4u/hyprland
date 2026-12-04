@@ -15,9 +15,9 @@
 	</a>
 </p>
 
-A dark desktop for Hyprland on Arch Linux, built around the keyboard. The setup is split across separate repositories, so you can install or replace the compositor config, Waybar theme, wofi launcher theme, dunst notifications, GTK 3 and GTK 4 themes, and helper scripts independently.
+A dark desktop for Hyprland on Arch Linux built around the keyboard. The setup is split across separate repositories so you can install or replace the compositor config, Waybar theme, wofi launcher theme, dunst notifications, GTK 3 and GTK 4 themes and helper scripts independently.
 
-![Desktop screenshot](https://imglink.cc/cdn/sPC5eu-5Yc.png)
+![Desktop screenshot](https://files.catbox.moe/j40620.webp)
 
 ## What is included
 
@@ -36,7 +36,7 @@ A dark desktop for Hyprland on Arch Linux, built around the keyboard. The setup 
 
 - Arch Linux. The package names and installation notes below use Arch's official repositories.
 - Hyprland 0.55 or newer. This configuration uses Hyprland's Lua configuration API. Check the installed version with `hyprctl version`.
-- The packages listed in the installation section. The Archinstall profile supplies some of them; the rest are additional packages for this setup.
+- The packages listed in the installation section. The Archinstall profile supplies some of them the rest are additional packages for this setup.
 
 ## Installation
 
@@ -59,7 +59,7 @@ These packages cover different parts of the desktop:
 | `qt5-wayland`, `qt6-wayland`        | Wayland platform support for Qt 5 and Qt 6 applications.                                                          |
 | `polkit-kde-agent`                  | Graphical authentication prompts for applications that request elevated privileges.                               |
 
-You normally do not need to install package dependencies yourself. `pacman` resolves required dependencies while installing a package. Optional features may need separate packages, as with Thunar archives, trash, network backends, and MTP below.
+You normally do not need to install package dependencies yourself. `pacman` resolves required dependencies while installing a package. Optional features may need separate packages, as with Thunar archives, trash, network backends and MTP below.
 
 For my install, I chose the `linux-lts` kernel, `Systemd-boot`, `PipeWire` for audio, `power-profiles-daemon` for power profiles, and `ufw` for the firewall. I also added `noto-fonts`, `noto-fonts-extra`, and `ttf-dejavu`. These are installation choices, not requirements for this setup. Configure services such as UFW according to your needs. Installing a firewall package alone does not configure its rules.
 
